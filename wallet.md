@@ -31,6 +31,9 @@ addnode=45.64.254.42
 for latest addnode please join us
 [discord](https://discord.gg/RUsxYaa)
 
+cold and hot wallet 
+[cold hot wallet setup](https://github.com/solariumcoin/wallets/blob/wallet/Solarium%20MN%20Setup%20Guide.pdf)
+
 
 
 
