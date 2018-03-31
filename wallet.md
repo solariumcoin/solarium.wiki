@@ -28,7 +28,7 @@ addnode=103.19.211.58
 addnode=113.212.124.58
 addnode=45.64.254.42
 
-for latest addnode please join us
+for latest addnode please join us 👍 
 [discord](https://discord.gg/RUsxYaa)
 
 cold and hot wallet setup here 👍 
